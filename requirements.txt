@@ -1,0 +1,7 @@
+pytest
+requests
+pydantic
+faker
+pytest-xdist
+pytest-html
+testcontainers
